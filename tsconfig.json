@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "target": "ES2020",
+    "lib": ["ES2020"],
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "allowJs": true,
+    "noEmit": false,
+    "allowImportingTsExtensions": false,
+    "outDir": "../dist/server",
+    "rootDir": "../",
+    "baseUrl": "..",
+    "resolveJsonModule": true,
+    "isolatedModules": false,
+    "strict": false,
+    "declaration": false,
+    "sourceMap": false
+  },
+  "include": ["../backend/**/*", "../shared/**/*"],
+  "exclude": ["node_modules", "../frontend", "../dist"]
+}
